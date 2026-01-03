@@ -5,8 +5,8 @@ GL02 Cronix a été développé dans le souci d'accompagner les enseignants dans
 
 ## Environnement
 Systèmes d’exploitation compatibles: Windows et Linux
-Dépendance système : [Node.js](http://node.js/)
-Autres dépendances nécessaires : canvas 3.2.0 et bcrypt 6.0.0 contenues dans [package.js](http://package.js/)
+Dépendance système : Node.js
+Autres dépendances nécessaires : canvas 3.2.0 et bcrypt 6.0.0 contenues dans package.js
 L’IDE utilisé dans le développement du projet est Visual Studio Code
 
 
@@ -20,20 +20,20 @@ profils : profils de questions sous format JSON
 results : fichiers JSON des examens
 review : fichiers GIFT des examens
 vCards : fichiers vCard générés pour les enseignants
-node_modules : modules [Node.js](http://node.js/) installés
-[package-lock.js](http://package-lock.js/) et [package.js](http://package.js/) : dépendances à installer
-[README.md](http://readme.md/) : guide d’utilisation et description
+node_modules : modules Node.js installés
+package-lock.js et package.js : dépendances à installer
+README.md : guide d’utilisation et description
 src : code source principal avec
-[authManager.js](http://authmanager.js/) : gestion de l’authentification
-[config.js](http://config.js/) : exports des chemins du projet
-[cli.js](http://cli.js/) : interface pour le choix du profil et lancement des fonctionnalités
+authManager.js : gestion de l’authentification
+config.js : exports des chemins du projet
+cli.js : interface pour le choix du profil et lancement des fonctionnalités
 Le dossier output: outils d’affichage et génération de fichiers
 Le dossier core : logique métier (construction et parsing des fichiers GIFT; classification, recherche et affichage des questions; calcul et comparaison des profils; …)
 
 
 ## Lancement
 Après installation des dépendances avec la commande “ npm install “:
-Lancez la commande node [cli.js](http://cli.js/) dans le répertoire src/cli ;
+Lancez la commande node cli.js dans le répertoire src/cli ;
 
 ## Pistes d’évolution
 Possibilité pour un enseignant de remplir son profil
