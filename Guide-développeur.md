@@ -24,11 +24,11 @@ On distingue notamment les dossiers :
 * package-lock.js et package.js : dépendances à installer
 * README.md : guide d’utilisation et description
 * src : code source principal avec
- * authManager.js : gestion de l’authentification
- * config.js : exports des chemins du projet
- * cli.js : interface pour le choix du profil et lancement des fonctionnalités
- * Le dossier output: outils d’affichage et génération de fichiers
- * Le dossier core : logique métier (construction et parsing des fichiers GIFT; classification, recherche et affichage des questions; calcul et comparaison des profils; …)
+  * authManager.js : gestion de l’authentification
+  * config.js : exports des chemins du projet
+  * cli.js : interface pour le choix du profil et lancement des fonctionnalités
+  * Le dossier output: outils d’affichage et génération de fichiers
+  * Le dossier core : logique métier (construction et parsing des fichiers GIFT; classification, recherche et affichage des questions; calcul et comparaison des profils; …)
 
 
 ## Lancement
