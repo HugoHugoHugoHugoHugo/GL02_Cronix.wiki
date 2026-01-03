@@ -32,8 +32,9 @@ On distingue notamment les dossiers :
 
 
 ## Lancement
-Après installation des dépendances avec la commande “ npm install “:
-Lancez la commande node cli.js dans le répertoire src/cli ;
+Placez-vous dans le dossier source du projet.
+Après installation des dépendances avec la commande `npm install` :
+Lancez la commande `node cli.js` dans le répertoire src/cli ;
 
 ## Pistes d’évolution
 * Possibilité pour un enseignant de remplir son profil
