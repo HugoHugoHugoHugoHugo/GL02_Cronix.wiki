@@ -6,6 +6,7 @@ Lien vers le guide : [guide de démarrage utilisateur](https://github.com/HugoHu
 
 ## Guide développeurs
 
+Lien vers le guide : [guide développeurs](https://github.com/HugoHugoHugoHugoHugo/GL02_Cronix/wiki/Guide-d%C3%A9veloppeur)
 
 ## Plan de test
 
