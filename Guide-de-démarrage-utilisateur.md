@@ -18,11 +18,20 @@ Un fois les prérequis remplis, démarrer l’application depuis le même dossie
 Simuler un examen en rentrant le nom du fichier
 
 ### Enseignant : 
+
+Un compte enseignant est déjà enregistré : 
+ID:prof1@utt.fr
+mdp:password123
+
 Concevoir un test
 Rechercher une question
 Simuler un examen
 
 ### Gestionnaire : 
+
+Le compte gestionnaire enregistré est :
+mdp : 0102
+
 Générer un histogramme
 Générer une vCard enseignant
 Profiler une banque de questions
