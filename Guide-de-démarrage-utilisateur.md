@@ -7,7 +7,7 @@ GL02 Cronix a été développé dans le souci d'accompagner les enseignants dans
 
 ## Démarrage
 ### Prérequis
-Les prérequis (installation, configurations, …) doivent être vérifiés par le service informatique ou nom(s) équivalent(s) de l’établissement. 
+Les prérequis (installation, configurations, …) doivent être vérifiés par le service informatique de l’établissement. 
 Dans un terminal, se placer à la source du projet (le dossier où se trouve le fichier package.json) et exécuter la commande ```npm install``` afin d’installer les dépendances nécessaires au fonctionnement de l’application.
 
 Un fois les prérequis remplis, démarrer l’application depuis le même dossier en utilisant la commande ```node ./cli/cli.js```.
