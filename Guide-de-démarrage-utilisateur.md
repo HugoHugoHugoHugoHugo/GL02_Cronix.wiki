@@ -40,4 +40,4 @@ Simuler un examen
 Créer des comptes
 
 ## Support
-Rapprochez vous du service informatique ou nom(s) équivalent(s) de l’établissement.
+Rapprochez vous du service informatique de l’établissement ou référez-vous à la page [Issues](https://github.com/HugoHugoHugoHugoHugo/GL02_Cronix/issues) du github du projet.
