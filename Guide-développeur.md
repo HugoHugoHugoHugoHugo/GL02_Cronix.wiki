@@ -4,10 +4,10 @@ GL02 Cronix a été développé dans le souci d'accompagner les enseignants dans
 
 
 ## Environnement
-Systèmes d’exploitation compatibles: Windows et Linux
-Dépendance système : Node.js
-Autres dépendances nécessaires : canvas 3.2.0 et bcrypt 6.0.0 contenues dans package.js
-L’IDE utilisé dans le développement du projet est Visual Studio Code
+Systèmes d’exploitation compatibles: Windows et Linux  
+Dépendance système : Node.js  
+Autres dépendances nécessaires : canvas 3.2.0 et bcrypt 6.0.0 contenues dans package.js  
+L’IDE utilisé dans le développement du projet est Visual Studio Code.
 
 
 ## Organisation du code
