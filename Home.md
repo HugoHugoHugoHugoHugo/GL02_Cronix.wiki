@@ -10,3 +10,4 @@ Lien vers le guide : [guide développeurs](https://github.com/HugoHugoHugoHugoHu
 
 ## Plan de test
 
+[Cahier de recettes](https://docs.google.com/document/d/12ZhPg1GZKGreLDs746-_qzOm--wLncTpEu-8SzC62F0/edit?usp=sharing)
